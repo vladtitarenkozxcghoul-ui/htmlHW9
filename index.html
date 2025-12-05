@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наша страница</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            max-width: 1200px;
+            background-color: #f8f9fa;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 10px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+        .column {
+            flex: 1;
+            min-width: 350px;
+            max-width: 500px;
+        }
+        .person-card {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #4CAF50;
+            margin-bottom: 20px;
+        }
+        .person-title {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eee;
+        }
+        .section {
+            margin: 18px 0;
+            padding: 12px;
+            background-color: #f8f9fa;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+        .section:hover {
+            background-color: #e9f7ef;
+            transform: translateX(5px);
+        }
+        h2 {
+            color: #2c3e50;
+            font-size: 1.2em;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        h2:before {
+            content: "•";
+            color: #4CAF50;
+            font-weight: bold;
+            margin-right: 10px;
+            font-size: 1.5em;
+        }
+        p {
+            color: #555;
+            margin: 5px 0 0 20px;
+            padding: 5px 0;
+        }
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .column {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Наша страница</h1>
+    
+    <div class="container">
+        <!-- Первая колонка -->
+        <div class="column">
+            <div class="person-card">
+                <h2 class="person-title">Первый человек</h2>
+                
+                <div class="section">
+                    <h2>ФИО:</h2>
+                    <p>Титаренко Владислав Витальевич</p>
+                </div>
+                
+                <div class="section">
+                    <h2>Год рождения:</h2>
+                    <p>2007</p>
+                </div>
+                
+                <div class="section">
+                    <h2>Группа:</h2>
+                    <p>ИСПП 23 1/9</p>
+                </div>
+                
+                <div class="section">
+                    <h2>О себе:</h2>
+                    <p>Играю в Dota 2 на позиции керри, предпочитаю героев с поздним таймингом. Также увлекаюсь программированием на Python и веб-разработкой.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Вторая колонка -->
+        <div class="column">
+            <div class="person-card">
+                <h2 class="person-title">Второй человек</h2>
+                
+                <div class="section">
+                    <h2>ФИО:</h2>
+                    <p>Урсалиев Тимур Эдемович</p>
+                </div>
+                
+                <div class="section">
+                    <h2>Год рождения:</h2>
+                    <p>2008</p>
+                </div>
+                
+                <div class="section">
+                    <h2>Группа:</h2>
+                    <p>ИСПП 23 1/9</p>
+                </div>
+                
+                <div class="section">
+                    <h2>О себе:</h2>
+                    <p>йоу.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
