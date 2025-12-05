@@ -24,6 +24,7 @@
             flex-wrap: wrap;
             gap: 30px;
             justify-content: center;
+            margin-bottom: 40px;
         }
         .column {
             flex: 1;
@@ -75,6 +76,44 @@
             margin: 5px 0 0 20px;
             padding: 5px 0;
         }
+        
+        /* Стили для кнопки */
+        .subscribe-container {
+            text-align: center;
+            margin: 40px 0;
+            padding: 20px;
+        }
+        
+        .subscribe-btn {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 18px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.2);
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+        
+        .subscribe-btn:hover {
+            background-color: #3d8b40;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.3);
+        }
+        
+        .subscribe-btn:active {
+            transform: translateY(-1px);
+            box-shadow: 0 3px 10px rgba(76, 175, 80, 0.3);
+        }
+        
+        .subscribe-btn:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.4);
+        }
+        
         @media (max-width: 768px) {
             .container {
                 flex-direction: column;
@@ -82,6 +121,12 @@
             }
             .column {
                 width: 100%;
+            }
+            .subscribe-btn {
+                padding: 12px 30px;
+                font-size: 16px;
+                width: 90%;
+                max-width: 300px;
             }
         }
     </style>
@@ -144,5 +189,35 @@
             </div>
         </div>
     </div>
+    
+    <!-- Контейнер для кнопки подписки -->
+    <div class="subscribe-container">
+        <button class="subscribe-btn" id="subscribeBtn">Подписаться на новости</button>
+    </div>
+
+    <script>
+        // Добавляем функциональность кнопке
+        document.getElementById('subscribeBtn').addEventListener('click', function() {
+            const btn = this;
+            const originalText = btn.textContent;
+            
+            // Меняем текст кнопки
+            btn.textContent = 'Спасибо за подписку!';
+            btn.style.backgroundColor = '#2c3e50';
+            
+            // Можно добавить небольшую задержку для визуального эффекта
+            setTimeout(() => {
+                // Возвращаем исходный текст через 3 секунды
+                btn.textContent = originalText;
+                btn.style.backgroundColor = '#4CAF50';
+            }, 3000);
+            
+            // Здесь обычно был бы код для отправки данных на сервер
+            console.log('Пользователь подписался на новости');
+            
+            // Показываем простое уведомление
+            alert('Вы успешно подписались на новости!');
+        });
+    </script>
 </body>
 </html>
